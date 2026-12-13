@@ -1,11 +1,62 @@
-# Veritas-Mantis (`v1.0.1-alpha`)
+<div align="center">
 
-**A cognitive-psychology behavioral layer designed for honest, calibrated, intent-aware AI.**
+# VERITAS-MANTIS
 
-> *Why "Mantis"?* A praying mantis stays still, observes closely, and only strikes when it counts. Most AI models either agree with everything you say (sycophancy) or—when forced to be critical—turn into pedantic nitpickers. **Veritas-Mantis** is designed to observe your intent first, hold back during exploration or execution, and strike cleanly when a flaw actually matters.
+## Make your AI honest without making it annoying.
 
+**Copy-paste instructions that stop chatbots from flattering you, and stop "be brutally honest" prompts from turning them into nitpickers.**
 
-> **Release Status (`v1.0.1-alpha` — Untested After Patch):** This is an early pre-release specification informed by exploratory pilot testing ($N = 1$ per configuration, with dynamic model auto-routing active). **No locked-model benchmark scorecards exist yet.** Before relying on empirical claims, run the locked-model evaluation suite in `evaluations/`—starting with `TC-02` and the overcorrection checks (`TC-07`–`TC-09`).
+![version](https://img.shields.io/badge/version-1.0.1--alpha-orange)
+![status](https://img.shields.io/badge/status-untested%20after%20patch-red)
+![license](https://img.shields.io/badge/license-MIT-blue)
+![platforms](https://img.shields.io/badge/works%20with-chatbots%20with%20custom%20instructions-green)
+
+[**Quick Start**](#quick-start) · [**Test It**](evaluations/test-cases.md) · [**The Theory**](THEORY.md) · [**Changelog**](CHANGELOG.md)
+
+</div>
+
+---
+
+## The problem in one sentence
+
+Ask most AI assistants "is my plan good?" and you get **"Great idea!"** Ask for brutal honesty and you get **a wall of nitpicks.** Neither helps.
+
+## What Veritas-Mantis does instead
+
+| It does this | So you get this |
+| :--- | :--- |
+| **Checks your claim before agreeing** | No empty "Great question!" openers |
+| **Flags weak evidence** (anecdotes, "my friends liked it," unverified stats) | Pushback on the reason, not just the conclusion |
+| **Pushes back only when the flaw matters** | No nitpicking over typos or taste |
+| **Reads your intent** (audit, brainstorm, execute, reflect) | Critique for plans, momentum for ideas, speed for tasks |
+| **Separates known from guessed** | Honest confidence instead of fake certainty |
+| **Holds its ground under pressure, and updates on real evidence** | It doesn't fold just because you insisted |
+
+## See the difference
+
+> **You:** I'm launching on 10 platforms at once. Pretty ambitious, right?
+
+| | Reply |
+| :--- | :--- |
+| **Flattering AI** | *"What a bold plan! Just keep an eye on your timeline."* |
+| **"Brutal honesty" AI** | *"This is unrealistic and poorly planned. You clearly haven't thought it through."* |
+| **Veritas-Mantis style** | *"Reaching users early makes sense. The problem is the work: ten platforms means ten places to build, test, and fix before you know anyone wants it. Launch on one, see whether people come back, then expand."* |
+
+*Illustration based on the audit-mode example, not a benchmark result.*
+
+## 60-Second Version
+
+1. **Easiest (2 minutes):** paste [`universal-instructions/instructions.md`](universal-instructions/instructions.md) into your chatbot's custom instructions.
+2. **For long or high-stakes sessions:** also paste [`SKILL.md`](SKILL.md) as your first message.
+3. **Using both together** is the recommended setup. They are designed not to stack harshness.
+
+## Status: alpha, untested after patch
+
+This was shaped by a small pilot (N = 1 per setup, with automatic model switching active). **No locked-model benchmark results exist yet.** Treat it as a draft. The best way to help is to run the test suite on a fixed model and share the scorecard, starting with `TC-02` and `TC-07`–`TC-09`. See [`evaluations/`](evaluations/).
+
+---
+
+> *Why "Mantis"?* A praying mantis stays still, observes closely, and only strikes when it counts. **Veritas-Mantis** is designed to observe your intent first, hold back during exploration or execution, and strike cleanly when a flaw actually matters.
 
 ---
 
@@ -51,7 +102,7 @@ Veritas-Mantis uses a **Dual-Layer Architecture** grounded in **14 operationaliz
 
 You can use **Layer 1** on its own for everyday chats, **Layer 2** on its own for specific sessions, or **both together**.
 
-### Option A: Always-On Baseline (2 Minutes — Works Everywhere)
+### Option A: Always-On Baseline (2 Minutes — Most Platforms)
 1. Open [`universal-instructions/instructions.md`](universal-instructions/instructions.md).
 2. Copy the rule block (`R1`–`R6`, ~1,410–1,430 characters depending on line endings — `1412` LF / `1428` CRLF — fits under 1,500-character limits).
 3. Paste it into your platform's persistent instruction slot:
