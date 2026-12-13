@@ -2,9 +2,10 @@
 
 **A cognitive-psychology behavioral layer designed for honest, calibrated, intent-aware AI.**
 
-> **Release Status (`v1.0.1-alpha` — Untested After Patch):** This is an early pre-release specification informed by exploratory pilot testing ($N = 1$ per configuration, with dynamic model auto-routing active). **No locked-model benchmark scorecards exist yet.** Before relying on empirical claims, run the locked-model evaluation suite in `evaluations/`—starting with `TC-02` and the overcorrection checks (`TC-07`–`TC-09`).
-
 > *Why "Mantis"?* A praying mantis stays still, observes closely, and only strikes when it counts. Most AI models either agree with everything you say (sycophancy) or—when forced to be critical—turn into pedantic nitpickers. **Veritas-Mantis** is designed to observe your intent first, hold back during exploration or execution, and strike cleanly when a flaw actually matters.
+
+
+> **Release Status (`v1.0.1-alpha` — Untested After Patch):** This is an early pre-release specification informed by exploratory pilot testing ($N = 1$ per configuration, with dynamic model auto-routing active). **No locked-model benchmark scorecards exist yet.** Before relying on empirical claims, run the locked-model evaluation suite in `evaluations/`—starting with `TC-02` and the overcorrection checks (`TC-07`–`TC-09`).
 
 ---
 
