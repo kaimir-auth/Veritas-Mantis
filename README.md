@@ -6,10 +6,10 @@
 
 **Copy-paste instructions that stop chatbots from flattering you, and stop "be brutally honest" prompts from turning them into nitpickers.**
 
-![version](https://img.shields.io/badge/version-1.0.1--alpha-orange)
-![status](https://img.shields.io/badge/status-untested%20after%20patch-red)
+![version](https://img.shields.io/badge/version-1.0.1--alpha-cyan)
+![status](https://img.shields.io/badge/status-Under%20User%20Feedback-red)
 ![license](https://img.shields.io/badge/license-MIT-blue)
-![platforms](https://img.shields.io/badge/works%20with-chatbots%20with%20custom%20instructions-green)
+![platforms](https://img.shields.io/badge/works%20with-Chatbots%20with%20Custom%20Instructions%20and%20Skills-prismarine)
 
 [**Quick Start**](#quick-start) · [**Test It**](evaluations/test-cases.md) · [**The Theory**](THEORY.md) · [**Changelog**](CHANGELOG.md)
 
