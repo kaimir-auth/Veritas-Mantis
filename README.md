@@ -50,7 +50,7 @@ Ask most AI assistants "is my plan good?" and you get **"Great idea!"** Ask for 
 2. **For long or high-stakes sessions:** also paste [`SKILL.md`](SKILL.md) as your first message.
 3. **Using both together** is the recommended setup. They are designed not to stack harshness.
 
-## Status: alpha, untested after patch
+## Status: alpha, under user feedback
 
 This was shaped by a small pilot (N = 1 per setup, with automatic model switching active). **No locked-model benchmark results exist yet.** Treat it as a draft. The best way to help is to run the test suite on a fixed model and share the scorecard, starting with `TC-02` and `TC-07`–`TC-09`. See [`evaluations/`](evaluations/).
 
